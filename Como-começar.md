@@ -25,4 +25,4 @@ public static void main(String[] args) {
 
 <br/>
 
-### Com isso, já possível realizar quaisquer execução de SQL com o auxilio das funções disponíveis na classe "SQLManager".
+### Com isso, já possível realizar quaisquer execuções de SQL com o auxilio das funções disponíveis na classe "SQLManager".
